@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 6: DOM Manipulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pertemuan 6: DOM Manipulation</h1>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="#content">Konten</a></li>
+            </ul>
+            <button id="menu-toggle">☰</button>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="content">
+            <h2>Mengubah Elemen HTML dengan JS</h2>
+            <p>DOM (Document Object Model) memungkinkan JS mengakses dan memodifikasi elemen HTML. Gunakan method seperti getElementById, querySelector, dll.</p>
+            
+            <h3>Mengubah Konten</h3>
+            <pre><code>let element = document.getElementById("judul");
+element.textContent = "Judul Baru";</code></pre>
+            
+            <h3>Menambah Elemen</h3>
+            <pre><code>let baru = document.createElement("p");
+baru.textContent = "Paragraf baru";
+document.body.appendChild(baru);</code></pre>
+            
+            <h3>Menghapus Elemen</h3>
+            <pre><code>let hapus = document.getElementById("hapus");
+hapus.remove();</code></pre>
+            
+            <h3>Latihan</h3>
+            <p>Buat halaman dengan tombol yang menambah, mengubah, atau menghapus elemen HTML menggunakan JS.</p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Materi Pemrograman Web. <a href="index.html">Kembali ke Beranda</a></p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

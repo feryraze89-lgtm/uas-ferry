@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 7: Form dan Validasi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pertemuan 7: Form dan Validasi</h1>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="#content">Konten</a></li>
+            </ul>
+            <button id="menu-toggle">☰</button>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="content">
+            <h2>Membuat dan Memvalidasi Form</h2>
+            <p>Form HTML digunakan untuk input data. Validasi dengan JS memastikan data valid sebelum dikirim.</p>
+            
+            <h3>Contoh Form HTML</h3>
+            <pre><code>&lt;form id="form"&gt;
+    &lt;input type="text" id="nama" required&gt;
+    &lt;input type="email" id="email" required&gt;
+    &lt;button type="submit"&gt;Kirim&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+            
+            <h3>Validasi dengan JS</h3>
+            <pre><code>document.getElementById("form").addEventListener("submit", function(e) {
+    e.preventDefault();
+    let nama = document.getElementById("nama").value;
+    if (nama === "") {
+        alert("Nama wajib diisi!");
+    } else {
+        alert("Form berhasil dikirim!");
+    }
+});</code></pre>
+            
+            <h3>Latihan</h3>
+            <p>Buat form pendaftaran dengan validasi: nama, email, dan password. Gunakan JS untuk memeriksa input.</p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Materi Pemrograman Web. <a href="index.html">Kembali ke Beranda</a></p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

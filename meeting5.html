@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 5: JavaScript Dasar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pertemuan 5: JavaScript Dasar</h1>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="#content">Konten</a></li>
+            </ul>
+            <button id="menu-toggle">☰</button>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="content">
+            <h2>Variabel, Fungsi, dan Interaktivitas</h2>
+            <p>JavaScript (JS) adalah bahasa pemrograman untuk menambah interaktivitas. Mulai dengan variabel, tipe data, dan fungsi.</p>
+            
+            <h3>Variabel dan Tipe Data</h3>
+            <pre><code>let nama = "John"; // String
+let umur = 25; // Number
+let aktif = true; // Boolean</code></pre>
+            
+            <h3>Fungsi</h3>
+            <pre><code>function sapa(nama) {
+    return "Halo, " + nama;
+}
+
+console.log(sapa("John"));</code></pre>
+            
+            <h3>Event Listener</h3>
+            <pre><code>document.getElementById("tombol").addEventListener("click", function() {
+    alert("Tombol diklik!");
+});</code></pre>
+            
+            <h3>Latihan</h3>
+            <p>Buat script JS sederhana: variabel untuk menyimpan nama, fungsi untuk menampilkan pesan, dan event pada tombol.</p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Materi Pemrograman Web. <a href="index.html">Kembali ke Beranda</a></p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

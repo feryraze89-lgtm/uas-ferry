@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 4: Layout dengan CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pertemuan 4: Layout dengan CSS</h1>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="#content">Konten</a></li>
+            </ul>
+            <button id="menu-toggle">☰</button>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="content">
+            <h2>Flexbox, Grid, dan Responsivitas</h2>
+            <p>CSS menyediakan alat seperti Flexbox dan Grid untuk membuat layout yang fleksibel dan responsif. Flexbox cocok untuk layout satu dimensi, sedangkan Grid untuk dua dimensi.</p>
+            
+            <h3>Contoh Flexbox</h3>
+            <pre><code>.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item {
+    flex: 1;
+}</code></pre>
+            
+            <h3>Contoh Grid</h3>
+            <pre><code>.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}</code></pre>
+            
+            <h3>Media Queries untuk Responsivitas</h3>
+            <pre><code>@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+}</code></pre>
+            
+            <h3>Latihan</h3>
+            <p>Buat layout halaman dengan Flexbox: header, sidebar, dan konten utama yang responsif.</p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Materi Pemrograman Web. <a href="index.html">Kembali ke Beranda</a></p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pertemuan 3: CSS Dasar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Pertemuan 3: CSS Dasar</h1>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="#content">Konten</a></li>
+            </ul>
+            <button id="menu-toggle">☰</button>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="content">
+            <h2>Styling Halaman Web dengan CSS</h2>
+            <p>CSS (Cascading Style Sheets) digunakan untuk mengatur tampilan elemen HTML. CSS dapat ditambahkan secara inline, internal, atau eksternal.</p>
+            
+            <h3>Cara Menambahkan CSS</h3>
+            <ul>
+                <li><strong>Inline:</strong> Menggunakan atribut style pada tag HTML.</li>
+                <li><strong>Internal:</strong> Di dalam tag &lt;style&gt; di &lt;head&gt;.</li>
+                <li><strong>Eksternal:</strong> Melalui file .css terpisah (seperti style.css ini).</li>
+            </ul>
+            
+            <h3>Contoh CSS Dasar</h3>
+            <pre><code>body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+p {
+    margin: 10px;
+    padding: 5px;
+}</code></pre>
+            
+            <h3>Properti Umum</h3>
+            <ul>
+                <li>color: Warna teks</li>
+                <li>background-color: Warna latar</li>
+                <li>font-size: Ukuran font</li>
+                <li>margin/padding: Spasi</li>
+                <li>border: Garis tepi</li>
+            </ul>
+            
+            <h3>Latihan</h3>
+            <p>Styling halaman HTML dari Pertemuan 2 dengan CSS: ubah warna heading, tambahkan margin pada paragraf, dan atur background.</p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Materi Pemrograman Web. <a href="index.html">Kembali ke Beranda</a></p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
